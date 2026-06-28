@@ -1,0 +1,78 @@
+public class Conditionalstmt {
+    public static void main(String args[]){
+        int x=7;
+        if (x>5) {
+            System.out.println("hello");
+            
+        }
+        else 
+            System.out.println("bye");
+    }
+
+}
+output:
+hello
+
+public class Conditionalstmt {
+    public static void main(String args[]){
+        int x=7;
+        if (x>5) {
+            System.out.println("hello");
+            System.out.println("welcome");
+            
+        }
+        else 
+            System.out.println("bye");
+    }
+
+}
+
+output:
+hello
+welcome
+
+public class Conditionalstmt {
+    public static void main(String args[]){
+        int x=7;
+        if (x<5) {
+            System.out.println("hello");
+            System.out.println("welcome");
+        }
+        else 
+            System.out.println("bye");
+    }
+
+}
+output:
+bye
+public class Conditionalstmt {
+    public static void main(String args[]){
+        int x=7;
+        int y= 15;
+        if (x>y) {
+            System.out.println("hello");
+            System.out.println("welcome");
+            
+        }
+        else 
+            System.out.println("bye");
+    }
+}
+output:
+bye
+public class Conditionalstmt {
+    public static void main(String args[]){
+        int x=7;
+        int y= 15;
+        if (x<y) {
+            System.out.println("hello");
+            System.out.println("welcome");
+            
+        }
+        else 
+            System.out.println("bye");
+    }
+}
+output:
+hello
+welcome
